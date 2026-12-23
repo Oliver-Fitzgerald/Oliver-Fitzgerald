@@ -1,4 +1,4 @@
-Mainly programming in C++ on computer vision and workflow optimization projects
+Mainly programming personal projects in C++ for computer vision and workflow optimization, with ambitions to complete some game development and trading systems.
 
 # GitHub Stats
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Oliver-Fitzgerald&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
@@ -10,7 +10,6 @@ Mainly programming in C++ on computer vision and workflow optimization projects
 </picture>
 
 
-***
 # Contact Me
 
 Feel free to get in contact about anything :)
